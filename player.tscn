@@ -3,8 +3,8 @@
 [ext_resource type="Script" uid="uid://cg62ajhp0bnrp" path="res://player.gd" id="1_4flbx"]
 [ext_resource type="Texture2D" uid="uid://bk81ihvy75b55" path="res://Imeges/Player.png" id="2_onrkg"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_qg4gh"]
-size = Vector2(39, 39)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8tn2x"]
+size = Vector2(32, 37)
 
 [node name="player" type="CharacterBody2D" unique_id=174527191]
 motion_mode = 1
@@ -12,12 +12,12 @@ script = ExtResource("1_4flbx")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1579557123]
 position = Vector2(20, -26.999996)
-scale = Vector2(1.7, 1.5)
+scale = Vector2(1.5, 1.324)
 texture = ExtResource("2_onrkg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1034497530]
-position = Vector2(20, -26)
-shape = SubResource("RectangleShape2D_qg4gh")
+position = Vector2(21, -29.5)
+shape = SubResource("RectangleShape2D_8tn2x")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=636897555]
 position = Vector2(2, 0)
