@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://brekdj2a4d3cr"]
+
+[ext_resource type="Script" uid="uid://bmy47hgjn4c6k" path="res://menu.gd" id="1_ouk20"]
+[ext_resource type="Texture2D" uid="uid://2ghspay6vk85" path="res://Imeges/Sprite-0004.jpeg" id="2_mae5d"]
+
+[sub_resource type="FontVariation" id="FontVariation_qg4gh"]
+
+[node name="Menu" type="Control" unique_id=1911916549]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ouk20")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1768819048]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 1.0
+offset_right = -1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.7306456, 0.6698971, 0.49465424, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=204958345]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_mae5d")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1444650350]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -282.75
+offset_top = -182.0
+offset_right = 282.75
+offset_bottom = 182.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 35
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1324388250]
+layout_mode = 2
+theme_override_colors/font_focus_color = Color(0.6619115, 0.684469, 0.62785697, 1)
+theme_override_colors/font_pressed_color = Color(0.63370734, 0.6559435, 0.95117265, 1)
+theme_override_colors/icon_normal_color = Color(0.64147246, 0.73643553, 0.49321222, 1)
+theme_override_colors/icon_pressed_color = Color(0.7342322, 0.6431117, 0.7719678, 1)
+theme_override_colors/icon_hover_color = Color(0.73862785, 0.751112, 0.8472063, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0.3098171, 0.43473697, 0.16652575, 1)
+theme_override_fonts/font = SubResource("FontVariation_qg4gh")
+theme_override_font_sizes/font_size = 50
+text = "PLAY"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1287450751]
+layout_mode = 2
+theme_override_colors/font_focus_color = Color(0.6619115, 0.684469, 0.62785697, 1)
+theme_override_colors/font_pressed_color = Color(0.63370734, 0.6559435, 0.95117265, 1)
+theme_override_colors/icon_normal_color = Color(0.64147246, 0.73643553, 0.49321222, 1)
+theme_override_colors/icon_pressed_color = Color(0.7342322, 0.6431117, 0.7719678, 1)
+theme_override_colors/icon_hover_color = Color(0.73862785, 0.751112, 0.8472063, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0.3098171, 0.43473697, 0.16652575, 1)
+theme_override_fonts/font = SubResource("FontVariation_qg4gh")
+theme_override_font_sizes/font_size = 50
+text = "EXIT"
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=253759936]
+layout_mode = 2
+theme_override_colors/font_focus_color = Color(0.6619115, 0.684469, 0.62785697, 1)
+theme_override_colors/font_pressed_color = Color(0.63370734, 0.6559435, 0.95117265, 1)
+theme_override_colors/icon_normal_color = Color(0.64147246, 0.73643553, 0.49321222, 1)
+theme_override_colors/icon_pressed_color = Color(0.7342322, 0.6431117, 0.7719678, 1)
+theme_override_colors/icon_hover_color = Color(0.73862785, 0.751112, 0.8472063, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0.3098171, 0.43473697, 0.16652575, 1)
+theme_override_fonts/font = SubResource("FontVariation_qg4gh")
+theme_override_font_sizes/font_size = 50
+text = "DEMO"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
