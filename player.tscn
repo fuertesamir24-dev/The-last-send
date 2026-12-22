@@ -12,7 +12,7 @@ script = ExtResource("1_4flbx")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1579557123]
 position = Vector2(20, -26.999996)
-scale = Vector2(1.9, 1.676)
+scale = Vector2(1.7, 1.5)
 texture = ExtResource("2_onrkg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1034497530]
