@@ -53,6 +53,12 @@ size = Vector2(100.60115, 250.72018)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8fkhv"]
 size = Vector2(86.69446, 143.7687)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pvpiy"]
+size = Vector2(221.5649, 144.93896)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7522b"]
+radius = 70.89355
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pbtrp"]
 size = Vector2(74, 105.5)
 
@@ -233,6 +239,33 @@ region_rect = Rect2(1029.4702, 779.61005, 100.43005, 182.71002)
 position = Vector2(-178.98767, 252.9891)
 scale = Vector2(0.9999998, 0.9999998)
 shape = SubResource("RectangleShape2D_8fkhv")
+
+[node name="StaticBody2D13" type="StaticBody2D" parent="." unique_id=1614914819]
+position = Vector2(253.99997, 257.99997)
+scale = Vector2(0.3610681, 0.4287585)
+
+[node name="mesaplanta2" type="Sprite2D" parent="StaticBody2D13" unique_id=1672630933]
+position = Vector2(8.452028e-05, -2.332244)
+texture = ExtResource("1_fw466")
+region_enabled = true
+region_rect = Rect2(387.00006, 528.80005, 213.40009, 170.50006)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D13" unique_id=1964799113]
+position = Vector2(8.308655, -0.16760254)
+shape = SubResource("RectangleShape2D_pvpiy")
+
+[node name="StaticBody2D14" type="StaticBody2D" parent="." unique_id=1504727279]
+position = Vector2(143, 319)
+scale = Vector2(0.50867075, 0.483385)
+
+[node name="mesaplanta3" type="Sprite2D" parent="StaticBody2D14" unique_id=1939033131]
+texture = ExtResource("1_fw466")
+region_enabled = true
+region_rect = Rect2(197.41707, 525.1071, 173.0301, 171.69904)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D14" unique_id=1554211546]
+position = Vector2(3.9318166, -24.824932)
+shape = SubResource("CircleShape2D_7522b")
 
 [node name="salida" type="Sprite2D" parent="." unique_id=276774495]
 position = Vector2(515, 135)
