@@ -23,6 +23,12 @@ radius = 56.0432
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmx3l"]
 size = Vector2(185.89961, 199.74203)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_em8ec"]
+size = Vector2(291.7088, 189.42906)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dx17f"]
+size = Vector2(115.131386, 228.18399)
+
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_53nvb"]
 load_path = "res://.godot/imported/a_clean_transparent_background_pixel_art_tileset.png-73467c802bdbd15a960bc74195621be1.ctex"
 
@@ -78,19 +84,33 @@ position = Vector2(6.544389, 12.9219055)
 scale = Vector2(0.9999999, 0.99999964)
 shape = SubResource("RectangleShape2D_hmx3l")
 
-[node name="mostrador" type="Sprite2D" parent="." unique_id=485409266]
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=398983894]
 position = Vector2(345.1592, 136.15973)
 scale = Vector2(0.3736603, 0.46455386)
+
+[node name="mostrador" type="Sprite2D" parent="StaticBody2D4" unique_id=485409266]
 texture = ExtResource("1_fw466")
 region_enabled = true
 region_rect = Rect2(654.0001, 273.4431, 331.27155, 259.0022)
 
-[node name="nevera" type="Sprite2D" parent="." unique_id=1718342781]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=432848725]
+position = Vector2(-1.7642212, 23.334747)
+shape = SubResource("RectangleShape2D_em8ec")
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=431939034]
 position = Vector2(228.99997, 128)
 scale = Vector2(0.82514423, 0.52150893)
+
+[node name="nevera" type="Sprite2D" parent="StaticBody2D5" unique_id=1718342781]
+scale = Vector2(1.0000001, 1)
 texture = ExtResource("1_fw466")
 region_enabled = true
 region_rect = Rect2(526.42975, 258.08987, 130.68005, 257.73007)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=1907714535]
+position = Vector2(-3.0297546, 0.9587555)
+scale = Vector2(1.0000002, 1)
+shape = SubResource("RectangleShape2D_dx17f")
 
 [node name="pastels" type="Sprite2D" parent="." unique_id=1425646692]
 position = Vector2(115.98408, 148)
