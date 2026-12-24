@@ -59,6 +59,9 @@ size = Vector2(221.5649, 144.93896)
 [sub_resource type="CircleShape2D" id="CircleShape2D_7522b"]
 radius = 70.89355
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_em8ec"]
+radius = 55.317574
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pbtrp"]
 size = Vector2(74, 105.5)
 
@@ -266,6 +269,19 @@ region_rect = Rect2(197.41707, 525.1071, 173.0301, 171.69904)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D14" unique_id=1554211546]
 position = Vector2(3.9318166, -24.824932)
 shape = SubResource("CircleShape2D_7522b")
+
+[node name="StaticBody2D15" type="StaticBody2D" parent="." unique_id=484592314]
+position = Vector2(265, 348)
+scale = Vector2(0.42785347, 0.3065657)
+
+[node name="silla3" type="Sprite2D" parent="StaticBody2D15" unique_id=803650814]
+texture = SubResource("CompressedTexture2D_53nvb")
+region_enabled = true
+region_rect = Rect2(604.5796, 534.0933, 125.468506, 176.89337)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D15" unique_id=1931189437]
+position = Vector2(7.0117464, -16.309717)
+shape = SubResource("CircleShape2D_em8ec")
 
 [node name="salida" type="Sprite2D" parent="." unique_id=276774495]
 position = Vector2(515, 135)
