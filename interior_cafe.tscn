@@ -20,6 +20,9 @@ size = Vector2(196.63873, 110.78496)
 [sub_resource type="CircleShape2D" id="CircleShape2D_hmx3l"]
 radius = 56.0432
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hmx3l"]
+size = Vector2(185.89961, 199.74203)
+
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_53nvb"]
 load_path = "res://.godot/imported/a_clean_transparent_background_pixel_art_tileset.png-73467c802bdbd15a960bc74195621be1.ctex"
 
@@ -60,12 +63,20 @@ position = Vector2(3.9318237, -8.274983)
 scale = Vector2(1.3, 1.3)
 shape = SubResource("CircleShape2D_hmx3l")
 
-[node name="maquinacafe" type="Sprite2D" parent="." unique_id=1461273120]
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=527625576]
 position = Vector2(-4.2409344, 145.08333)
 scale = Vector2(0.54516685, 0.38049093)
+
+[node name="maquinacafe" type="Sprite2D" parent="StaticBody2D3" unique_id=1461273120]
+scale = Vector2(0.99999994, 0.99999994)
 texture = ExtResource("1_fw466")
 region_enabled = true
 region_rect = Rect2(8.310059, 262.62, 221.43008, 258.94012)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1197071255]
+position = Vector2(6.544389, 12.9219055)
+scale = Vector2(0.9999999, 0.99999964)
+shape = SubResource("RectangleShape2D_hmx3l")
 
 [node name="mostrador" type="Sprite2D" parent="." unique_id=485409266]
 position = Vector2(345.1592, 136.15973)
