@@ -16,3 +16,13 @@ func _physics_process(delta: float) -> void:
 	
 	velocity = direction * speed
 	move_and_slide()
+
+
+func _on_area_2d_body_entered(body: Node2D) -> void:
+	if body == self:
+		get_tree().change_scene_to_file("res://interior_cafe.tscn")
+
+
+func _on_salida_2_body_entered(body: Node2D) -> void:
+	if body == self:
+		get_tree().change_scene_to_file("res://Test.tscn")
